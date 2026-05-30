@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # D2C Customer Churn Prediction
 
 ## Objective
@@ -77,3 +78,7 @@ Logistic Regression
 Reason:
 
 Achieved higher validation and test performance than Random Forest while maintaining strong interpretability.
+=======
+# d2c-churn-model
+Customer churn prediction modeling and evaluation project
+>>>>>>> 32828b09d7716e3d6b7a1b83c2ac254f7149efcb
